@@ -2,7 +2,16 @@
   "name": "shareglow-mcp",
   "version": "0.1.0",
   "mcpName": "com.getshareglow/mcp",
-  "description": "Shareglow MCP server: scan link previews, generate OG images, short links and stats.",
+  "description": "MCP server for Shareglow: check link previews, generate Open Graph images, create short links and read click stats from Claude Code, Cursor or any MCP client.",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "open-graph",
+    "og-image",
+    "link-preview",
+    "short-links"
+  ],
   "license": "MIT",
   "type": "module",
   "repository": {
@@ -30,13 +39,13 @@
     "dev:worker": "wrangler dev"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.31.0",
-    "zod": "^4.6.5"
+    "@modelcontextprotocol/sdk": "^1.32.0",
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",
     "typescript": "^5.9.0",
     "vitest": "^3.2.0",
-    "wrangler": "^4.149.0"
+    "wrangler": "^4.177.0"
   }
 }
